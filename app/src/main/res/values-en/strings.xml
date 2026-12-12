@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyFirstApplication</string>
+    <string name="Tv_hello">hello everybody</string>
+</resources>

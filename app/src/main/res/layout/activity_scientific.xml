@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawer_layout_sci"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarSci"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/purple_500"
+            app:title="Calcul Scientifique"
+            app:titleTextColor="@color/white" />
+
+        <TextView
+            android:id="@+id/tvSciDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="bottom|end"
+            android:text="0"
+            android:textColor="@color/purple_700"
+            android:textSize="36sp"
+            android:padding="16dp"
+            android:maxLines="2"
+            android:scrollbars="vertical"
+            android:layout_margin="16dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:columnCount="5"
+            android:rowCount="7"
+            android:layout_margin="4dp">
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSin" android:text="SIN" android:textSize="12sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnCos" android:text="COS" android:textSize="12sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnTan" android:text="TAN" android:textSize="12sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnLog" android:text="LOG" android:textSize="12sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnLn" android:text="LN" android:textSize="12sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSqrt" android:text="√" android:textSize="16sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnPowY" android:text="X^Y" android:textSize="14sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnPow2" android:text="X²" android:textSize="16sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnPi" android:text="π" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnE" android:text="E" android:textSize="16sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnClear" android:text="C" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnBackspace" android:text="⌫" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnOpenParen" android:text="(" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnCloseParen" android:text=")" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnDivide" android:text="÷" android:textSize="20sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+
+            <!-- Row 4 -->
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn7" android:text="7" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn8" android:text="8" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn9" android:text="9" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnMultiply" android:text="×" android:textSize="20sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSubtract" android:text="−" android:textSize="20sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+
+            <!-- Row 5 -->
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn4" android:text="4" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn5" android:text="5" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn6" android:text="6" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnAdd" android:text="+" android:textSize="20sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_500" android:textColor="@color/white" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnFact" android:text="N!" android:textSize="14sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/rose_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+
+            <!-- Row 6 -->
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn1" android:text="1" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn2" android:text="2" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn3" android:text="3" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn0" android:text="0" android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnDot" android:text="." android:textSize="18sp" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/purple_200" android:textColor="@color/purple_700" app:cornerRadius="8dp"/>
+
+            <!-- Row 7 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEquals"
+                android:text="="
+                android:textSize="20sp"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnSpan="5"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:backgroundTint="@color/purple_700"
+                android:textColor="@color/white"
+                app:cornerRadius="8dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMore"
+                android:text="MORE..."
+                android:textSize="14sp"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnSpan="5"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:backgroundTint="@color/rose_500"
+                android:textColor="@color/white"
+                app:cornerRadius="8dp"/>
+        </GridLayout>
+    </LinearLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view_sci"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/header_menu"
+        app:menu="@menu/menu" />
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"/>
+</androidx.drawerlayout.widget.DrawerLayout>
